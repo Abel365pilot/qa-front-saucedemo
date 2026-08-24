@@ -1,5 +1,7 @@
 # Reto de Automatización QA - FrontEnd
 
+[![FrontEnd E2E](https://github.com/Abel365pilot/qa-front-saucedemo/actions/workflows/e2e.yml/badge.svg)](https://github.com/Abel365pilot/qa-front-saucedemo/actions/workflows/e2e.yml)
+
 Suite E2E para [Sauce Demo](https://www.saucedemo.com/) construida con **TypeScript**, **Playwright**, **Cucumber/Gherkin** y **Page Object Model**.
 
 ## Cobertura
@@ -22,6 +24,7 @@ La suite contiene seis escenarios independientes:
 ## Instalación reproducible
 
 ```bash
+git clone https://github.com/Abel365pilot/qa-front-saucedemo.git
 cd qa-front-saucedemo
 corepack enable
 corepack prepare pnpm@11.19.0 --activate
