@@ -1,0 +1,12 @@
+node_modules/
+dist/
+reports/
+screenshots/
+traces/
+playwright-report/
+test-results/
+.env
+.idea/
+.vscode/
+*.log
+.DS_Store
