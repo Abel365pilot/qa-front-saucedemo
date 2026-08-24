@@ -75,8 +75,8 @@ Después de `pnpm test`:
 - `reports/cucumber-report.html`: reporte navegable.
 - `reports/cucumber-report.json`: resultado estructurado.
 - `reports/cucumber-report.xml`: resultado JUnit para CI.
-- `screenshots/`: capturas PNG, solo ante fallos.
-- `traces/`: trazas Playwright ZIP, solo ante fallos.
+- `screenshots/`: capturas PNG ante cualquier escenario no aprobado.
+- `traces/`: trazas Playwright ZIP ante cualquier escenario no aprobado.
 
 Para abrir una traza:
 

@@ -52,11 +52,11 @@ After(async function (
     return;
   }
 
-  const failed = result?.status === Status.FAILED;
+  const shouldCaptureEvidence = result?.status !== Status.PASSED;
   const fileBase = `${Date.now()}-${safeFileName(pickle.name)}`;
 
   try {
-    if (failed && this.page) {
+    if (shouldCaptureEvidence && this.page) {
       const screenshotDirectory = resolve(process.cwd(), 'screenshots');
       await mkdir(screenshotDirectory, { recursive: true });
       const screenshotPath = resolve(screenshotDirectory, `${fileBase}.png`);
@@ -70,7 +70,7 @@ After(async function (
   } finally {
     try {
       if (this.traceStarted) {
-        if (failed) {
+        if (shouldCaptureEvidence) {
           const traceDirectory = resolve(process.cwd(), 'traces');
           await mkdir(traceDirectory, { recursive: true });
           const tracePath = resolve(traceDirectory, `${fileBase}.zip`);

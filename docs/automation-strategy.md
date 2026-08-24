@@ -27,12 +27,12 @@ La suite usa Cucumber como único runner. Playwright aporta la API del navegador
 - Aserciones web-first, sin esperas fijas ni `sleep`.
 - Navegador compartido por worker y contexto aislado por escenario.
 - Sin reintentos por defecto: un fallo no se oculta como intermitencia.
-- Captura PNG y trace ZIP únicamente al fallar.
+- Captura PNG y trace ZIP para cualquier resultado distinto de aprobado.
 - Datos de compra deterministas y productos identificados por nombre visible.
 
 ## Evidencia y diagnóstico
 
-Cada ejecución produce reportes HTML, JSON y JUnit en `reports/`. Ante un fallo también se guarda una captura en `screenshots/` y un trace en `traces/`. El trace se abre con `pnpm exec playwright show-trace <archivo.zip>`.
+Cada ejecución produce reportes HTML, JSON y JUnit en `reports/`. Ante cualquier escenario no aprobado también se guarda una captura en `screenshots/` y un trace en `traces/`. El trace se abre con `pnpm exec playwright show-trace <archivo.zip>`.
 
 ## Integración continua
 
